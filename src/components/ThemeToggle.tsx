@@ -1,4 +1,4 @@
-import { UiButton, useTheme } from "../ui-kit";
+import { UiButton, useTheme } from "net-ui-5";
 
 const ThemeToggle = () => {
   const { theme, toggleTheme } = useTheme();

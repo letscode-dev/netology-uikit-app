@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { UiButton, UiModal } from "../ui-kit";
+import { UiButton, UiModal } from "net-ui-5";
 
 const StatusModal = () => {
   const [open, setOpen] = useState(false);

@@ -2,7 +2,7 @@
 import ThemeToggle from "./components/ThemeToggle";
 import ButtonIcon from "./components/ButtonIcon";
 import Feedback from "./components/Feedback";
-import { UiBadge } from "./ui-kit";
+import { UiBadge } from "net-ui-5";
 
 const App = () => {
   return (
